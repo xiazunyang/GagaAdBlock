@@ -8,3 +8,6 @@
 
 Package: `io.github.xiazunyang.gagoadblock`
 Source: https://github.com/xiazunyang/GagaAdBlock
+
+SHA-256:
+`dee99aa6dcd379ffb0ab0a0b957c77d627b8029fb2459afe595827fada846c8d`
