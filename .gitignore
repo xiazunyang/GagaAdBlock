@@ -1,0 +1,6 @@
+build/
+libs/
+debug.keystore
+verification/
+*.jks
+*.keystore
